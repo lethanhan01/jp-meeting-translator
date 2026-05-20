@@ -1,0 +1,23 @@
+{
+  "name": "jp-meeting-caption-translator",
+  "version": "1.0.0",
+  "description": "Translate Japanese Google Meet captions to Vietnamese in real-time using OpenAI API",
+  "scripts": {
+    "dev": "node build.js --watch",
+    "build": "node build.js",
+    "watch": "node build.js --watch"
+  },
+  "keywords": [
+    "chrome-extension",
+    "google-meet",
+    "translation",
+    "japanese",
+    "vietnamese",
+    "openai"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0"
+  }
+}

@@ -1,0 +1,1 @@
+chrome.runtime.onInstalled.addListener(e=>{e.reason==="install"?(console.log("[JP Caption Translator] Extension installed. Please configure API key in Settings."),chrome.runtime.openOptionsPage()):e.reason==="update"&&console.log("[JP Caption Translator] Extension updated.")});
